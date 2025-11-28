@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 03 - Chat Box</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="chat-container">
+  <h1>Chat Box</h1>
+
+  <div id="chatBox" class="chat-box"></div>
+
+  <div class="chat-input">
+    <input type="text" id="msgInput" placeholder="Nhập tin nhắn...">
+    <button id="sendBtn">Gửi</button>
+  </div>
+
+  <div class="chat-explanation">
+    <h2>💡 Logic & Tư duy lập trình Chat Box</h2>
+    <ul>
+      <li><strong>State array:</strong> Lưu toàn bộ tin nhắn user & bot trong <code>chatMessages</code>.</li>
+      <li><strong>LocalStorage:</strong> Lưu dữ liệu tin nhắn, khi F5 không mất chat.</li>
+      <li><strong>Async bot reply:</strong> <code>setTimeout</code> trả lời bot sau 2s, không block UI.</li>
+      <li><strong>Escape input:</strong> Chống XSS, nhập HTML sẽ hiển thị text.</li>
+      <li><strong>Responsive CSS:</strong> Bubble chat căn trái/phải, max-width 70%, tự động xuống dòng khi dài.</li>
+    </ul>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

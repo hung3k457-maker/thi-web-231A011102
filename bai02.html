@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 02 - Game Đoán Số</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="game-container">
+  <h1>Game Đoán Số (1-100)</h1>
+  <input type="number" id="guessInput" placeholder="Nhập số dự đoán">
+  <button id="guessBtn">Đoán</button>
+  <p id="guessMessage"></p>
+  <p id="guessCount"></p>
+  <div id="confetti"></div>
+</div>
+
+ <div class="game-explanation">
+    <h2>💡 Logic & Tư duy lập trình Game Đoán Số</h2>
+    <ul>
+      <li><strong>Generate số ngẫu nhiên:</strong> <code>Math.floor(Math.random()*100)+1</code> → số nguyên 1–100.</li>
+      <li><strong>Xử lý input:</strong> Dùng <code>parseInt</code> và <code>isNaN</code> để tránh lỗi khi người dùng nhập text hoặc để trống.</li>
+      <li><strong>So sánh dự đoán:</strong> Nếu lớn → "Quá cao", nhỏ → "Quá thấp", đúng → "Chính xác!".</li>
+      <li><strong>Đếm số lần thử:</strong> Sử dụng biến <code>count</code> để theo dõi số lần dự đoán.</li>
+      <li><strong>Hiệu ứng confetti:</strong> Khi đoán đúng, hiển thị 🎊🎉 để tăng trải nghiệm người dùng.</li>
+      <li><strong>Kiểm tra khoảng nhập:</strong> Có thể thêm check 1–100 để đảm bảo hợp lệ.</li>
+    </ul>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

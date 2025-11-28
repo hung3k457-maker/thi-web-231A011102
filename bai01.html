@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 01 - TODO Matrix</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="todo-container">
+
+  <div class="todo-left">
+    <img src="images/avatar.jpg" class="avatar">
+    <h2>Hoàng Phi Hùng</h2>
+    <p>MSSV: 231A011102</p>
+  </div>
+
+  <div class="todo-right">
+    <h1>TODO Matrix - Ma trận Eisenhower</h1>
+
+    <div class="add-task">
+      <input type="text" id="taskName" placeholder="Nhập tên công việc">
+      <select id="taskPriority">
+        <option value="1">Quan trọng & Khẩn cấp</option>
+        <option value="2">Quan trọng - Không khẩn cấp</option>
+        <option value="3">Không quan trọng - Khẩn cấp</option>
+        <option value="4">Không quan trọng & Không khẩn cấp</option>
+      </select>
+      <button id="addTaskBtn">Thêm</button>
+    </div>
+
+    <div class="matrix">
+      <div id="cell1" class="matrix-cell">Quan trọng & Khẩn cấp</div>
+      <div id="cell2" class="matrix-cell">Quan trọng - Không khẩn cấp</div>
+      <div id="cell3" class="matrix-cell">Không quan trọng - Khẩn cấp</div>
+      <div id="cell4" class="matrix-cell">Không quan trọng & Không khẩn cấp</div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
